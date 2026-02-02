@@ -4,7 +4,7 @@ import { Plus, Trash2, Check, Sparkles, ShoppingBag, Dumbbell, Droplets, Salad, 
 import { ProductItem, NutritionalGoal } from '../types';
 import { CameraScanner } from './CameraScanner';
 import { PlateAnalysisModal } from './PlateAnalysisModal';
-import { analyzeProductImage } from '../services/geminiService';
+import { analyzeProductImage } from '../services/aiService';
 
 interface ShoppingListProps {
   items: ProductItem[];

@@ -2,7 +2,7 @@
 import React, { useEffect, useState } from 'react';
 import { X, Loader2, PieChart as PieChartIcon, CheckCircle2, AlertCircle, ArrowRight } from 'lucide-react';
 import { PieChart, Pie, Cell, ResponsiveContainer, Tooltip } from 'recharts';
-import { analyzeHarvardPlate } from '../services/geminiService';
+import { analyzeHarvardPlate } from '../services/aiService';
 import { ProductItem, PlateAnalysis } from '../types';
 
 interface PlateAnalysisModalProps {

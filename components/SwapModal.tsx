@@ -2,7 +2,7 @@
 import React, { useEffect, useState } from 'react';
 import { X, Loader2, Sparkles, CheckCircle2, ChefHat, BookOpen } from 'lucide-react';
 import { ProductItem, SwapOption, NutritionalGoal } from '../types';
-import { getSwapSuggestions, getQuickRecipe } from '../services/geminiService';
+import { getSwapSuggestions, getQuickRecipe } from '../services/aiService';
 
 interface SwapModalProps {
   item: ProductItem;
