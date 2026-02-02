@@ -1,0 +1,7 @@
+{
+  "name": "NutriSwap",
+  "description": "Умный помощник для здоровых покупок с ИИ-сканером и рецептами.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
